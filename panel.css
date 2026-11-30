@@ -1,0 +1,61 @@
+/* 右パネルの「情報を取り直す」のボタン（T191）。欄の見出しの行の右端にアイコンだけを出し、
+   文言はカーソルを乗せたときのツールチップにする。文言は値として保存した HTML なので日英の両方を入れてあり、
+   表示言語（コアが <html lang> に入れる）に合わせて片方を隠す。日本語以外は英語を出す */
+:scope { position: relative; }
+.nf-refresh {
+  position: absolute;
+  top: 3px;
+  right: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  color: var(--skin-text-secondary);
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+/* ビューアーの詳細パネルは見出しが欄の上端にあり、上の余白が無い */
+:scope.vw-sp__section .nf-refresh { top: -4px; right: 0; }
+.nf-refresh:hover {
+  color: var(--skin-text-primary);
+  background: color-mix(in srgb, var(--skin-text-primary) 10%, transparent);
+}
+.nf-refresh:active { opacity: 0.7; }
+/* ツールチップ（アイコンの左に出す） */
+.nf-refresh span {
+  position: absolute;
+  right: calc(100% + 6px);
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 3px 7px;
+  font-size: 11px;
+  white-space: nowrap;
+  color: var(--skin-text-primary);
+  background: var(--skin-bg-elevated);
+  border: 1px solid var(--skin-border);
+  border-radius: 4px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.12s;
+}
+.nf-refresh:hover span { opacity: 1; }
+.nf-refresh__ja:not(:lang(ja)) { display: none; }
+.nf-refresh__en:lang(ja) { display: none; }
+
+/* 取れなかったときの知らせ（取れたら消える）。文言は日英の両方を入れてあり、表示言語で片方を隠す */
+.nf-notice {
+  margin: 2px 0;
+  padding: 6px 8px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--skin-text-primary);
+  background: color-mix(in srgb, var(--wc-color-warning) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--wc-color-warning) 45%, transparent);
+  border-radius: 4px;
+}
+.nf-notice__ja:not(:lang(ja)) { display: none; }
+.nf-notice__en:lang(ja) { display: none; }

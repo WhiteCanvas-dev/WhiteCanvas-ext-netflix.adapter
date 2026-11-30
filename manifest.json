@@ -1,0 +1,87 @@
+{
+  "id": "netflix.adapter",
+  "name": "Netflix Adapter",
+  "description": "Netflix の作品ページから作品の情報を web-bookmark に提供するアダプター。",
+  "descriptionKey": "netflixAdapter.manifest.description",
+  "author": "WhiteCanvas Dev",
+  "version": "0.1.2",
+  "minAppVersion": "0.1.0",
+  "type": "extension",
+  "permissions": [
+    "media:read",
+    "media:write",
+    "metadata:write",
+    "search:write",
+    "net:fetch:*.netflix.com"
+  ],
+  "hooks": [
+    "app-started",
+    "web-bookmark:registered",
+    "media-indexed",
+    "preview-action"
+  ],
+  "entry": {
+    "js": "plugins/main.js"
+  },
+  "panelStyle": "panel.css",
+  "dependsOn": [
+    "web-bookmark"
+  ],
+  "group": "web-bookmark",
+  "locales": {
+    "ja": "locales/ja.json",
+    "en": "locales/en.json"
+  },
+  "searchFilters": [
+    {
+      "token": "site",
+      "key": "site",
+      "label": "サイト",
+      "labelKey": "netflixAdapter.searchFilters.site.label",
+      "valueSource": "siteBadges"
+    }
+  ],
+  "metadataLabels": {
+    "site": {
+      "label": "サイト",
+      "labelKey": "netflixAdapter.metadata.site"
+    },
+    "title": {
+      "label": "作品名",
+      "labelKey": "netflixAdapter.metadata.title"
+    },
+    "year": {
+      "label": "年",
+      "labelKey": "netflixAdapter.metadata.year"
+    },
+    "rating": {
+      "label": "区分",
+      "labelKey": "netflixAdapter.metadata.rating"
+    },
+    "genre": {
+      "label": "ジャンル",
+      "labelKey": "netflixAdapter.metadata.genre"
+    },
+    "seasons": {
+      "label": "シーズン数",
+      "labelKey": "netflixAdapter.metadata.seasons"
+    },
+    "cast": {
+      "label": "出演",
+      "labelKey": "netflixAdapter.metadata.cast"
+    },
+    "director": {
+      "label": "監督",
+      "labelKey": "netflixAdapter.metadata.director"
+    },
+    "creator": {
+      "label": "クリエイター",
+      "labelKey": "netflixAdapter.metadata.creator"
+    },
+    "description": {
+      "label": "あらすじ",
+      "labelKey": "netflixAdapter.metadata.description"
+    }
+  },
+  "icon": "<svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"4\" fill=\"#000\"/><path d=\"M8 4h3l2 8V4h3v16h-3l-2-8v8H8z\" fill=\"#E50914\"/></svg>"
+}

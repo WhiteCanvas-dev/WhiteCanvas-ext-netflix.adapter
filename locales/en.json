@@ -1,0 +1,14 @@
+{
+  "netflixAdapter.searchFilters.site.label": "Site",
+  "netflixAdapter.metadata.site": "Site",
+  "netflixAdapter.metadata.title": "Title",
+  "netflixAdapter.metadata.year": "Year",
+  "netflixAdapter.metadata.rating": "Rating",
+  "netflixAdapter.metadata.genre": "Genre",
+  "netflixAdapter.metadata.seasons": "Seasons",
+  "netflixAdapter.metadata.cast": "Cast",
+  "netflixAdapter.metadata.director": "Director",
+  "netflixAdapter.metadata.creator": "Creator",
+  "netflixAdapter.metadata.description": "Synopsis",
+  "netflixAdapter.manifest.description": "An adapter that provides title information from Netflix pages to web-bookmark."
+}

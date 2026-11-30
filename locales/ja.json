@@ -1,0 +1,14 @@
+{
+  "netflixAdapter.searchFilters.site.label": "サイト",
+  "netflixAdapter.metadata.site": "サイト",
+  "netflixAdapter.metadata.title": "作品名",
+  "netflixAdapter.metadata.year": "年",
+  "netflixAdapter.metadata.rating": "区分",
+  "netflixAdapter.metadata.genre": "ジャンル",
+  "netflixAdapter.metadata.seasons": "シーズン数",
+  "netflixAdapter.metadata.cast": "出演",
+  "netflixAdapter.metadata.director": "監督",
+  "netflixAdapter.metadata.creator": "クリエイター",
+  "netflixAdapter.metadata.description": "あらすじ",
+  "netflixAdapter.manifest.description": "Netflix の作品ページから作品の情報を web-bookmark に提供するアダプター。"
+}
