@@ -2,7 +2,7 @@
 
 # Netflix Adapter
 
-Recognizes Netflix links you register as web bookmarks and reads the title information from the page. It works with the core "Web ブックマーク登録" (Web bookmark) extension, which fetches the page title and thumbnail.
+Recognizes Netflix links you register as web bookmarks and reads the title information from the page. It works with the core "Web Bookmarks" extension, which fetches the page title and thumbnail.
 
 ## What it does
 
@@ -19,10 +19,10 @@ Register a Netflix title page URL with the Web bookmark button in the icon panel
 
 ## Good to know
 
-- The name in the list is the page title as the "Web ブックマーク登録" extension fetched it, so it can still include "Watch … | Netflix". Rename it if you like.
+- The name in the list is the page title as the "Web Bookmarks" extension fetched it, so it can still include "Watch … | Netflix". Rename it if you like.
 - The details are in the language of the page. The page follows the region in the URL and the display language of WhiteCanvas.
 - Playback pages (`netflix.com/watch/…`) need sign-in and are not read.
-- It needs the "Web ブックマーク登録" extension. In the Extension panel, it is listed under that extension.
+- It needs the "Web Bookmarks" extension. In the Extension panel, it is listed under that extension.
 - This extension is not bundled with WhiteCanvas.
 
 ## Source
