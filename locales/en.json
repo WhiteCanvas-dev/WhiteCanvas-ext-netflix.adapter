@@ -10,5 +10,5 @@
   "netflixAdapter.metadata.director": "Director",
   "netflixAdapter.metadata.creator": "Creator",
   "netflixAdapter.metadata.description": "Synopsis",
-  "netflixAdapter.manifest.description": "An adapter that provides title information from Netflix pages to web-bookmark."
+  "netflixAdapter.manifest.description": "Netflix details for your web bookmarks: title, cast, synopsis, and more."
 }

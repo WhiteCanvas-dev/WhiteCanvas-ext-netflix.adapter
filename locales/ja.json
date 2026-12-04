@@ -10,5 +10,5 @@
   "netflixAdapter.metadata.director": "監督",
   "netflixAdapter.metadata.creator": "クリエイター",
   "netflixAdapter.metadata.description": "あらすじ",
-  "netflixAdapter.manifest.description": "Netflix の作品ページから作品の情報を web-bookmark に提供するアダプター。"
+  "netflixAdapter.manifest.description": "Netflix の Web ブックマークに、作品名・出演・あらすじなどの情報を付けます。"
 }
